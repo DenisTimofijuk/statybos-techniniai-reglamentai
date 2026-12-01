@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "last_full_audit": "2026-11-01",
-  "last_mechanical_audit": "2026-11-01",
-  "last_vtpsi_check": "2026-11-01",
+  "last_mechanical_audit": "2026-12-01",
+  "last_vtpsi_check": "2026-12-01",
   "open_issues": [
     {
       "id": "d1-129-point-3-2-year-mismatch",
@@ -25,6 +25,7 @@
     "Set last_full_audit only after a repository-wide semantic/legal hygiene review.",
     "Mechanical CI runs do not by themselves count as a full audit.",
     "2026-10-01 full audit: mechanical structure reproduced cleanly; live VTPSI STR index remained at update date 2026-09-11 with the catalog baseline still current; STR 2.02.12:2026 remained published but not effective until 2027-01-01; no justified substantive knowledge refactor identified.",
-    "2026-11-01 full audit: mechanical checks reproduced with 0 errors/0 warnings (repository files fetched through GitHub connector); live VTPSI index updated 2026-09-11 and 63 listed STR codes matched the catalog baseline; D1-129 official e-TAR/e-Seimas texts confirm 2027-01-01 effective date and seven repeals. Focused edits documented the 3.2 2025/2026 reference discrepancy and corrected provenance of a Supreme Court press summary. Open items track official text discrepancy and GitHub-runner VTPSI access; no unverified legal rewrite or broad refactoring."
+    "2026-11-01 full audit: mechanical checks reproduced with 0 errors/0 warnings (repository files fetched through GitHub connector); live VTPSI index updated 2026-09-11 and 63 listed STR codes matched the catalog baseline; D1-129 official e-TAR/e-Seimas texts confirm 2027-01-01 effective date and seven repeals. Focused edits documented the 3.2 2025/2026 reference discrepancy and corrected provenance of a Supreme Court press summary. Open items track official text discrepancy and GitHub-runner VTPSI access; no unverified legal rewrite or broad refactoring.",
+    "2026-12-01 audit: reproduced mechanical checks with no findings; live VTPSI index remains 2026-09-11, 63 codes match. Reviewed all four knowledge documents and added routing links to the road-servitude note. Official register metadata still shows D1-129 effective 2027-01-01; direct legal-text endpoints returned HTTP 403, so point 3.2 wording could not be independently reverified in full. GitHub runner status could not be retrieved. Both existing issues remain open; no substantive legal edits. Full-audit completion date retained pending verification of point 3.2."
   ]
 }
