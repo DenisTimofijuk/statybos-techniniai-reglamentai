@@ -31,6 +31,11 @@ This is the fast routing layer. It tells you **where to look first**; it is not 
 | Shelters / collective protection / cover | STR 2.07.02:2024 | Civil-protection shelter design and installation |
 | Heating / ventilation / AC | STR 2.09.02:2005 | HVAC requirements |
 
+## Cross-cutting research paths
+
+- Road servitudes, private driveway grading, retaining walls and access disputes: [ROAD_SERVITUDES_AND_GRADING.md](ROAD_SERVITUDES_AND_GRADING.md).
+- Surface runoff and neighbouring-plot drainage: [COMMON_DECISION_PATHS.md](COMMON_DECISION_PATHS.md).
+
 ## 2027 consolidation: STR 2.02.12:2026 „Pastatai“
 
 Effective **2027-01-01**, STR 2.02.12:2026 becomes the main consolidated building-design regulation and repeals these seven older STRs:
