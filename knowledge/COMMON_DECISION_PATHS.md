@@ -86,6 +86,28 @@ From **2027-01-01**, re-check the rule under **STR 2.02.12:2026 „Pastatai“**
 - Legal/administrative case cross-check: https://lagk.lrv.lt/media/viesa/saugykla/2024/5/OHS-C0MxhKA.pdf (2024-03-13, especially p. 7 discussing the 2022 D1-717 text and historical superseded requirements)
 - VTPSI STR index checked **2026-10-24**, page updated **2026-09-11**, equals repository baseline: https://vtpsi.lrv.lt/lt/teisine-informacija/teises-aktai-2/statybos-techniniai-reglamentai/
 
+## “Can existing naturally regenerated trees near a boundary be preserved?”
+
+**Research path; verified 2026-12-22.** Distinguish planting/establishing new vegetation from natural regeneration, ownership of the trunk, actual interference with neighbouring land and public-law protected-tree status. Do not equate an existing tree's proximity to a boundary with an automatic duty to fell it.
+
+- **D1-717**, consolidated from 2022-01-20, points 1, 2, 5.11 and appendix: planting/establishment rules. Application to genuinely spontaneous growth should be distinguished from intentional planting. In case eII-559-903/2025 (Klaipėda District Court; secondary reproduction, appeal status not verified), AAD expressly distinguished naturally regenerated trees from planted ones; court held proximity contrary to planting distances was not an exclusion from protected-tree status under Government Resolution 206, and upheld the penalty for felling a protected birch without permission. Do not overstate this as a binding universal civil-law exemption.
+- **CK arts. 4.42 and 4.98:** distinguish interfering overhanging branches/roots (notice, deadline, actual interference) from removal of the entire tree. **LAT ruling 2024-09-05, e3K-3-151-403/2024, paras. 49–56 (especially 51–53)**: claimant in a negatory action concerning plants on or near the boundary must prove actual infringement of ownership rights; statutory distance noncompliance alone does not establish infringement. Plants entirely on claimant's land are a distinct situation (para. 49). The court remanded the disputed near-boundary/boundary plant issue rather than granting blanket immunity. CK 4.46 applies to boundary-marking objects serving both plots where exclusive ownership cannot be determined; verify its conditions, not every boundary tree automatically jointly owned.
+- **Želdynų įstatymas X-1241**, arts. 12(2)–(3), 13 (consolidated from 2025-01-01): qualifying trees are protected by law; a separate municipality council decision can protect other qualifying trees. Felling/removal/intensive pruning generally requires authorization, subject to statutory exceptions.
+- **Government Resolution 2008-03-12 No. 206**, consolidated from 2021-12-24, criteria point 2 exclusions and appendix: private residential-use land in cities: listed species including oaks, birches and pines with trunk diameter at 1.3 m height >=20 cm; outside cities >=30 cm. Willows are not in that particular private residential row; check actual land use, other location categories and exclusions. No separate registration is constitutive of this statutory status.
+- **Minister's order D1-716**, consolidated from 2023-06-07, criteria 2.2.1–2.2.4: municipality can designate ecologically valuable tree groups >=0.01 ha (100 m²), trees >=6 cm diameter in specified general-plan zones including residential zones, plants in urban natural-framework areas, and certain individual species in cities/towns approved by municipal decision. Eligibility does not guarantee designation; assess location, condition, vitality, exclusions and local procedures.
+- Practical evidence: cadastral boundary and surveyed trunk positions, dated historical orthophotos/photos, arborist inventory (species, diameter at 1.3 m, condition, risk), written municipal status confirmation/designation application. Evidence of existence is not itself protected status. Prior existence or neighbour consent does not extinguish later legitimate interference claims. Do not recommend forest registration without first checking forest inventory, planning and land-use consequences.
+
+Official sources:
+- D1-717: https://e-seimas.lrs.lt/rs/actualedition/TAIS.312347/EDZUDfNkiV/
+- LAT full ruling, official bulletin Teismų praktika No. 62, pp. 44–46: https://www.lat.lt/data/public/uploads/2025/09/teismu_praktika_nr_62.pdf#page=45
+- CK: https://www.e-tar.lt/portal/lt/legalAct/TAR.8A39C83848CB
+- Želdynų įstatymas current edition metadata: https://e-seimas.lrs.lt/portal/legalActEditions/lt/TAD/TAIS.301807
+- Resolution 206: https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.315873/ZwQChPwWRP
+- D1-716: https://e-seimas.lrs.lt/rs/actualedition/TAIS.312346/sDyPnAsRtI/
+- AAD official guidance: https://aad.lrv.lt/lt/konsultacijos/atmintines/augalai/zeldiniu-prieziura-tvarkymas-ir-apsauga/
+- Secondary reproduction of eII-559-903/2025 (not official case repository): https://www.temidy.lt/byla/076ce056-badf-4619-851d-013caac8ff7b
+- VTPSI live index checked 2026-12-22: update date 2026-09-11, unchanged baseline.
+
 ## “What are the accessibility requirements?”
 
 Primary: **STR 2.03.01:2019 „Statinių prieinamumas“**.
