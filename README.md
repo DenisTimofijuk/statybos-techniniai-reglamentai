@@ -17,7 +17,7 @@ For AI / ChatGPT project sessions:
 - VTPSI page update date: **2026-09-11**
 - Baseline captured: **2026-09-28**
 - STR entries in the VTPSI list: **63**
-- Current/future transition already tracked: **STR 2.02.12:2026 „Pastatai“**, effective **2027-01-01**
+- Effective transition: **STR 2.02.12:2026 „Pastatai“**, effective **2027-01-01**
 
 ## Purpose
 
@@ -38,7 +38,7 @@ It is deliberately not a substitute for the official register. e-TAR / e-Seimas 
 - `data/str-catalog.json` — machine-readable VTPSI STR inventory and validity metadata
 - `knowledge/REGULATION_MAP.md` — where to look by topic/problem
 - `knowledge/COMMON_DECISION_PATHS.md` — recurring multi-regulation research paths
-- `knowledge/TRANSITIONS_2027.md` — known upcoming changes and replacement rules
+- `knowledge/TRANSITIONS_2027.md` — 2027 effective transition and historical replacement rules
 - `scripts/search_catalog.py` — local STR catalog lookup helper
 - `scripts/check_vtpsi.py` — checks the VTPSI page update date and current STR inventory
 - `scripts/audit_knowledge.py` — mechanical documentation/catalog hygiene checks
