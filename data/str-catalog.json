@@ -6,8 +6,9 @@
   "regulation_count": 63,
   "notes": [
     "Canonical list follows the VTPSI page as of the stated update date.",
-    "STR 2.02.12:2026 is published but takes effect on 2027-01-01.",
-    "Seven legacy building-design STRs are marked valid_until=2026-12-31 because Order D1-129 repeals them from 2027-01-01."
+    "STR 2.02.12:2026 effective from 2027-01-01.",
+    "Seven legacy building-design STRs are marked valid_until=2026-12-31 because Order D1-129 repeals them from 2027-01-01.",
+    "Transition statuses verified 2027-01-01 against D1-129 points 1–3.1 (https://www.e-tar.lt/rs/legalact/753873807a8c11f1b53dfa020e517810/) and VTPSI announcement 2026-12-30 (https://vtpsi.lrv.lt/lt/naujienos/nuo-2027-m-sausio-1-d-naujas-statybos-techninis-reglamentas-str-202122026-pastatai-RDX/). VTPSI listing flags/count retain the 2026-09-11 inventory snapshot, not current legal validity."
   ],
   "regulations": [
     {
@@ -330,7 +331,7 @@
     {
       "code": "STR 2.02.01:2004",
       "title": "Gyvenamieji pastatai",
-      "status": "active",
+      "status": "repealed",
       "source_url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.20B8999D0CC7/lbVUoEjZEo",
       "source_registry": "e-TAR",
       "vtpsi_listed": true,
@@ -344,7 +345,7 @@
     {
       "code": "STR 2.02.02:2004",
       "title": "Visuomeninės paskirties statiniai",
-      "status": "active",
+      "status": "repealed",
       "source_url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.B7AFE0723734/NdvLDQQoGT",
       "source_registry": "e-TAR",
       "vtpsi_listed": true,
@@ -406,7 +407,7 @@
     {
       "code": "STR 2.02.07:2012",
       "title": "Sandėliavimo, gamybos ir pramonės statiniai. Pagrindiniai reikalavimai",
-      "status": "active",
+      "status": "repealed",
       "source_url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.8EF1358E6A4D/mlGDAoVIWr",
       "source_registry": "e-TAR",
       "vtpsi_listed": true,
@@ -420,7 +421,7 @@
     {
       "code": "STR 2.02.08:2012",
       "title": "Automobilių saugyklų projektavimas",
-      "status": "active",
+      "status": "repealed",
       "source_url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.C2B38E4BAC50/vzqxJgwdmT",
       "source_registry": "e-TAR",
       "vtpsi_listed": true,
@@ -434,7 +435,7 @@
     {
       "code": "STR 2.02.09:2005",
       "title": "Vienbučiai ir dvibučiai gyvenamieji pastatai",
-      "status": "active",
+      "status": "repealed",
       "source_url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.724DD894F26B/exTuVrKgne",
       "source_registry": "e-TAR",
       "vtpsi_listed": true,
@@ -448,7 +449,7 @@
     {
       "code": "STR 2.02.11:2004",
       "title": "Šaldomieji pastatai ir patalpos",
-      "status": "active",
+      "status": "repealed",
       "source_url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.907EFC38C840",
       "source_registry": "e-TAR",
       "vtpsi_listed": true,
@@ -474,7 +475,7 @@
     {
       "code": "STR 2.03.02:2005",
       "title": "Gamybos, pramonės ir sandėliavimo statinių sklypų tvarkymas",
-      "status": "active",
+      "status": "repealed",
       "source_url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.16C15369E365/fWJjrZSVLp",
       "source_registry": "e-TAR",
       "vtpsi_listed": true,
@@ -776,7 +777,7 @@
     {
       "code": "STR 2.02.12:2026",
       "title": "Pastatai",
-      "status": "future",
+      "status": "active",
       "source_url": "https://www.e-tar.lt/portal/lt/legalAct/753873807a8c11f1b53dfa020e517810/asr",
       "source_registry": "e-TAR",
       "vtpsi_listed": true,
