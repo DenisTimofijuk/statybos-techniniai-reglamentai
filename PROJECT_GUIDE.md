@@ -259,7 +259,7 @@ If STR alone cannot establish the answer, research the other controlling source 
 
 ## 9. Important 2027 transition
 
-**STR 2.02.12:2026 „Pastatai“** becomes effective on **2027-01-01**.
+**STR 2.02.12:2026 „Pastatai“** entered into force on **2027-01-01**.
 
 It replaces several older building-design STRs. Details are maintained in:
 
